@@ -1,0 +1,9 @@
+{% extends 'news/base.html' %}
+
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+<h1>Добро пожаловать на новостной сайт!</h1>
+<p>Здесь вы найдёте актуальные новости.</p>
+<a href="{% url 'news:news_list' %}">Перейти к новостям →</a>
+{% endblock %}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Новостной сайт{% endblock %}</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        nav { margin-bottom: 20px; }
+        nav a { margin: 0 15px; text-decoration: none; color: #007acc; }
+        nav a:hover { text-decoration: underline; }
+        .news-item { border-bottom: 1px solid #ddd; padding: 15px 0; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="{% url 'news:index' %}">Главная</a>
+        <a href="{% url 'news:news_list' %}">Новости</a>
+    </nav>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+</body>
+</html>

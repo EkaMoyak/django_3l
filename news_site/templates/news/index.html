@@ -1,0 +1,32 @@
+{% extends 'news/base.html' %}
+
+{% block title %}Главная — NewsHub{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h1 class="display-4">Добро пожаловать на NewsHub</h1>
+    <p class="lead">Самые свежие и важные новости из мира технологий, науки, спорта и экологии</p>
+    <a href="{% url 'news:news_list' %}" class="btn btn-light btn-lg mt-3">Читать новости</a>
+</div>
+
+<div class="row text-center">
+    <div class="col-md-4">
+        <div class="p-3">
+            <h3>🔥 Актуально</h3>
+            <p>Следи за последними событиями в реальном времени.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="p-3">
+            <h3>🧠 Экспертиза</h3>
+            <p>Глубокие аналитические материалы от ведущих журналистов.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="p-3">
+            <h3>🌍 Глобально</h3>
+            <p>Новости со всего мира — без цензуры и предвзятости.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
